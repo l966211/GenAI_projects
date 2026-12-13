@@ -1,0 +1,8 @@
+.env
+data/chroma_db/
+data/*.csv
+data/*.log
+__pycache__/
+*.pyc
+.DS_Store
+evaluation/results.csv

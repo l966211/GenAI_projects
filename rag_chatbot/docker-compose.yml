@@ -1,0 +1,14 @@
+version: "3.9"
+
+services:
+  rag-chatbot:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      # Persist ChromaDB index and scraped CSV between container restarts
+      - ./data:/app/data
+      - ./evaluation:/app/evaluation
+    restart: unless-stopped
